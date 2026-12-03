@@ -115,6 +115,7 @@
     height: calc(100% - 60px);
     pointer-events: none;
     overflow: visible;
+    z-index: 0;
   }
   .route path {
     fill: none;
@@ -133,7 +134,7 @@
     height: 100%;
     min-height: 0;
     align-items: center;
-    z-index: 1;
+    z-index: 2;
   }
   .map-hint {
     position: absolute;
@@ -557,8 +558,7 @@
         <div class="map-hint">Explore as oito unidades do curso. Clique nos pontos do mapa para ver os detalhes e atividades.</div>
         <svg class="route" viewBox="0 0 800 460" preserveAspectRatio="none" aria-hidden="true">
           <path d="M 80 145 C 80 100, 120 90, 170 90 L 700 90 C 755 90, 780 110, 780 160 L 780 300 C 780 350, 730 365, 680 365 L 100 365 C 45 365, 20 345, 20 300 L 20 145"/>
-          <circle cx="90" cy="90" r="8"/><circle cx="285" cy="90" r="8"/><circle cx="485" cy="90" r="8"/><circle cx="680" cy="90" r="8"/>
-          <circle cx="680" cy="365" r="8"/><circle cx="485" cy="365" r="8"/><circle cx="285" cy="365" r="8"/><circle cx="100" cy="365" r="8"/>
+          <!-- Pontos de conexão removidos: na escala responsiva, coincidiam com as bordas dos cartões. -->
         </svg>
         <div class="nodes" id="mapNodes"></div>
       </div>
